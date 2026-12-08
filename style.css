@@ -1,0 +1,81 @@
+body {
+    background: #160D2D;
+    color: white;
+    font-family: Georgia, serif;
+    padding: 20px;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1, span {
+    color: #FF55B8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+section {
+    text-align: center;
+    padding: 30px;
+}
+
+.hero {
+    background: #28164A;
+    padding: 50px;
+    margin: 40px auto;
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 45px;
+}
+
+.hero p {
+    color: #D7C8F2;
+    font-size: 20px;
+}
+
+.btn, button {
+    display: inline-block;
+    background: #E91E9A;
+    color: white;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 30px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+form {
+    background: #28164A;
+    max-width: 450px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+input, select {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 14px;
+    margin: 15px 0;
+    background: #160D2D;
+    color: white;
+    border: 1px solid #D7C8F2;
+    border-radius: 8px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #D7C8F2;
+}
